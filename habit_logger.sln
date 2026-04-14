@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "habit_logger", "habit_logger.csproj", "{515AECCA-C3C0-F594-2091-509D4F6DA729}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{515AECCA-C3C0-F594-2091-509D4F6DA729}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{515AECCA-C3C0-F594-2091-509D4F6DA729}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{515AECCA-C3C0-F594-2091-509D4F6DA729}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{515AECCA-C3C0-F594-2091-509D4F6DA729}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {27CCEB78-7DE7-46E6-8EF8-002E5BE2960B}
+	EndGlobalSection
+EndGlobal
